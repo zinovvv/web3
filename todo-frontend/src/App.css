@@ -1,0 +1,157 @@
+/* src/App.css */
+
+body {
+  font-family: sans-serif;
+  background-color: #f4f4f9;
+  color: #333;
+  padding: 20px;
+}
+
+.app-container {
+  max-width: 700px;
+  margin: 0 auto;
+  background: #fff;
+  padding: 20px;
+  border-radius: 8px;
+  box-shadow: 0 2px 4px rgba(0, 0, 0, 0.1);
+}
+
+h1 {
+  text-align: center;
+  color: #4a4a4a;
+}
+
+/* Стили для формы */
+.todo-form {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+  margin-bottom: 20px;
+  padding: 15px;
+  border: 1px solid #ddd;
+  border-radius: 5px;
+}
+
+.todo-form input,
+.todo-form textarea {
+  padding: 10px;
+  border: 1px solid #ccc;
+  border-radius: 4px;
+  font-size: 16px;
+}
+
+.todo-form button {
+  padding: 10px 15px;
+  background-color: #5c67f2;
+  color: white;
+  border: none;
+  border-radius: 4px;
+  cursor: pointer;
+  font-size: 16px;
+  transition: background-color 0.2s;
+}
+
+.todo-form button:hover {
+  background-color: #4a54e1;
+}
+
+/* Стили для списка задач */
+.todo-list ul {
+  list-style: none;
+  padding: 0;
+}
+
+.todo-list li {
+  background: #f9f9f9;
+  border: 1px solid #eee;
+  padding: 15px;
+  margin-bottom: 10px;
+  border-radius: 5px;
+}
+
+.todo-list li {
+  /* ... */
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  transition: background-color 0.3s;
+}
+
+/* Стиль для выполненной задачи */
+.todo-list li.completed {
+  background-color: #e8f5e9; /* Светло-зеленый фон */
+}
+
+.todo-list li.completed h3 {
+  text-decoration: line-through; /* Перечеркнутый текст */
+  color: #888;
+}
+
+.task-content {
+  flex-grow: 1;
+}
+
+.task-actions {
+  display: flex;
+  gap: 10px;
+}
+
+.task-actions button {
+  padding: 5px 10px;
+  border: none;
+  border-radius: 4px;
+  cursor: pointer;
+  background-color: #ffc107; /* Желтый */
+  color: #333;
+}
+
+.task-actions .delete-btn {
+  background-color: #f44336; /* Красный */
+  color: white;
+}
+
+.task-actions button:hover {
+  opacity: 0.8;
+}
+
+.task-link {
+  color: inherit; /* Наследовать цвет от родителя */
+  text-decoration: none; /* Убрать подчеркивание */
+}
+
+.task-link:hover h3 {
+  color: #5c67f2; /* Подсвечивать заголовок при наведении */
+}
+
+.task-detail-container .todo-form {
+  border: none;
+  padding: 0;
+}
+
+.task-detail-container label {
+  font-weight: bold;
+  margin-top: 10px;
+  display: block;
+}
+
+.form-actions {
+  display: flex;
+  gap: 10px;
+  margin-top: 20px;
+  align-items: center;
+}
+
+.cancel-link {
+    color: #888;
+    text-decoration: none;
+}
+
+.cancel-link:hover {
+    text-decoration: underline;
+}
+
+.message {
+    margin-top: 15px;
+    color: green;
+    font-weight: bold;
+}
